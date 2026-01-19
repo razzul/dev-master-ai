@@ -1,0 +1,7 @@
+{
+  "name": "DevMaster AI",
+  "description": "Adaptive AI-powered learning platform for software engineers to master any tech stack through daily tasks, coding evaluations, and personalized roadmaps.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
